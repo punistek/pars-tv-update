@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.16",
+  "versionCode": 18,
+  "versionName": "1.0.18",
   "forceUpdate": false,
   "title": "Yeni Güncelleme",
   "message": "PARS TV için yeni sürüm yayınlandı.",
-  "apkUrl": "https://github.com/punistek/pars-tv-update/releases/download/v1.0.16/pars.apk",
-  "publishedAt": "2026-08-15"
+  "apkUrl": "https://github.com/punistek/pars-tv-update/releases/download/v1.0.18/pars.apk",
+  "publishedAt": "2026-11-11"
 }
